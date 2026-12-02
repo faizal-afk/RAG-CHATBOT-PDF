@@ -3,11 +3,11 @@ RAG Chatbot for PDF Documents
 A Retrieval-Augmented Generation (RAG) chatbot that answers questions from your PDF files and shows the source page for each answer. It runs fully locally using Ollama, so there are no paid APIs and your documents stay on your computer.
 
 Features
-📥 Upload a PDF and ask questions about it in a chat interface
-📌 Answers include source page citations
-🧠 Reduces hallucination: the model is told to answer only from the retrieved context
-⚡ Streams answers in real time in a Streamlit chat UI
-🔒 100% local: no API keys, no cloud, no cost
+ Upload a PDF and ask questions about it in a chat interface
+ Answers include source page citations
+ Reduces hallucination: the model is told to answer only from the retrieved context
+ Streams answers in real time in a Streamlit chat UI
+ 100% local: no API keys, no cloud, no cost
 Tech Stack
 
 Python · LangChain · ChromaDB (vector database) · Ollama (Llama 3.2, nomic-embed-text embeddings) · Streamlit
