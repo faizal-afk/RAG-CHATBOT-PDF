@@ -52,5 +52,6 @@ Answer quality depends on the PDF text: scanned or image-only PDFs need OCR firs
 Llama 3.2 runs on your own hardware, so speed depends on your CPU/GPU and RAM.
 Tables and images in PDFs may not be understood well.
 Screenshots
-<img width="959" height="471" alt="image" src="https://github.com/user-attachments/assets/f969e65c-3383-4bb7-93f1-b6b0e16236e7" />
+<img width="928" height="504" alt="image" src="https://github.com/user-attachments/assets/59e43af2-f44d-4a5c-a40d-9b118fda3a88" />
+
 # RAG-CHATBOT-PDF
